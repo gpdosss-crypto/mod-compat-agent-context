@@ -26,5 +26,8 @@
 - Definitive Epic Fight 20.15.5 source location (upstream repository + commit) for all anchors. (Needed by: Session 1)
 - Tick/frame conversion rules (T-rules) between mod timing and engine timing. (Derived during animation CRs)
 
+## Owner-added shared context
+- 2026-12-30: `VIDEO_PUBLISHING.md` — the owner's standing guidance for any agent that publishes mod-showcase videos to his YouTube channels (kimr Mod / Modetaris): search-first human titles, mandatory Modetaris app mention + download link in every description, morning scheduling per audience timezone, long-form thumbnail rules. Unrelated to the Epic Fight workload; do not delete.
+
 ## Changelog
 - 2026-12-28: Repository bootstrapped. `AGENTS.md` (MCA-INST-v1.0) committed; `CONTEXT.md` created with initial pins, decisions, and backlog; README updated.
